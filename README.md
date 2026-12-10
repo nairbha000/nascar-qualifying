@@ -1,5 +1,7 @@
 # Does Qualifying Matter in NASCAR? Start vs. Finish by Track Type
 
+[![tests](https://github.com/nairbha000/nascar-qualifying/actions/workflows/tests.yml/badge.svg)](https://github.com/nairbha000/nascar-qualifying/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/python-3.12-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 **Question:** How much does a Cup Series driver's starting position predict where they finish, and does the answer change by track type?
 
 **Data:** Every NASCAR Cup Series points race from 2023 to 2025 (108 races, 4,045 driver results), from the open [nascaR.data](https://github.com/kyleGrealis/nascaR.data) package (results sourced from DriverAverages.com).
